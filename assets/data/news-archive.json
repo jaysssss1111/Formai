@@ -1,5 +1,27 @@
 [
   {
+    "title": "Design by numbers: is AI ruining UX or just pouring gasoline on the fire?",
+    "url": "https://uxdesign.cc/design-by-numbers-is-ai-ruining-ux-or-just-pouring-gasoline-on-the-fire-24164d49e422?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "date": "2026-11-05",
+    "summary": "In March 2025, the Computer History Museum and IEEE Spectrum staged a debate on a single question: when a large language model answers you, does it even understand what it’s saying? Does it comprehend what the words…",
+    "topic": "design",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*NxZYfrz8aLvN2VAE-JFQKQ.png"
+  },
+  {
+    "title": "Securing the agentic enterprise with data lineage",
+    "url": "https://www.technologyreview.com/2026/11/04/1147596/securing-the-agentic-enterprise-with-data-lineage/",
+    "source": "MIT Technology Review",
+    "date": "2026-11-04",
+    "summary": "A sales representative asks an AI agent for customer pricing, and the agent pulls data from multiple sources: restricted pricing systems, internal communications, and archived quotes. The output looks accurate to the…",
+    "topic": "agents",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/10/MITTR2026_CyberhavenV1COV1200SocialCards.png?resize=1200,600",
+    "take": {
+      "en": "If an agent can read restricted data, it can repeat it. Check what each agent can see before it answers customers or staff.",
+      "fi": "Jos agentti näkee rajattua tietoa, se voi myös toistaa sitä. Tarkista, mitä kukin agentti näkee, ennen kuin se vastaa asiakkaille tai henkilöstölle."
+    }
+  },
+  {
     "title": "Meta acquires AI coding startup Conductor",
     "url": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/",
     "source": "TechCrunch",

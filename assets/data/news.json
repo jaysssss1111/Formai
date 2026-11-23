@@ -70,6 +70,24 @@
     }
   },
   {
+    "title": "Binding of Isaac developer removes AI music from Repentance Plus",
+    "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
+    "source": "The Verge",
+    "date": "2026-11-22",
+    "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs…",
+    "topic": "code",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/j7yPmbNCP4I-HD.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+  },
+  {
+    "title": "Building AI that can work across the enterprise",
+    "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
+    "source": "MIT Technology Review",
+    "date": "2026-11-16",
+    "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving…",
+    "topic": "agents",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/10/MITTRInfosysSAP-social-card.png?resize=1200,600"
+  },
+  {
     "title": "AI is the new old design material",
     "url": "https://uxdesign.cc/ai-is-the-new-old-design-material-0e7f83540c9a?source=rss----138adf9c44c---4",
     "source": "UX Collective",
@@ -86,27 +104,5 @@
     "summary": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U.S. Pro subscribers.",
     "topic": "agents",
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/chatgpt-wallet.jpg?resize=1200,729"
-  },
-  {
-    "title": "Design by numbers: is AI ruining UX or just pouring gasoline on the fire?",
-    "url": "https://uxdesign.cc/design-by-numbers-is-ai-ruining-ux-or-just-pouring-gasoline-on-the-fire-24164d49e422?source=rss----138adf9c44c---4",
-    "source": "UX Collective",
-    "date": "2026-11-05",
-    "summary": "In March 2025, the Computer History Museum and IEEE Spectrum staged a debate on a single question: when a large language model answers you, does it even understand what it’s saying? Does it comprehend what the words…",
-    "topic": "design",
-    "image": "https://cdn-images-1.medium.com/max/1024/1*NxZYfrz8aLvN2VAE-JFQKQ.png"
-  },
-  {
-    "title": "Securing the agentic enterprise with data lineage",
-    "url": "https://www.technologyreview.com/2026/11/04/1147596/securing-the-agentic-enterprise-with-data-lineage/",
-    "source": "MIT Technology Review",
-    "date": "2026-11-04",
-    "summary": "A sales representative asks an AI agent for customer pricing, and the agent pulls data from multiple sources: restricted pricing systems, internal communications, and archived quotes. The output looks accurate to the…",
-    "topic": "agents",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/10/MITTR2026_CyberhavenV1COV1200SocialCards.png?resize=1200,600",
-    "take": {
-      "en": "If an agent can read restricted data, it can repeat it. Check what each agent can see before it answers customers or staff.",
-      "fi": "Jos agentti näkee rajattua tietoa, se voi myös toistaa sitä. Tarkista, mitä kukin agentti näkee, ennen kuin se vastaa asiakkaille tai henkilöstölle."
-    }
   }
 ]
