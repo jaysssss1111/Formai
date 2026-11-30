@@ -70,6 +70,24 @@
     }
   },
   {
+    "title": "How I use AI as a solo designer",
+    "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "date": "2026-11-27",
+    "summary": "I’ve been part of a growing 30+ strong design team for 6 years — a great team with a wide skill set, within a large organization. When AI became popular, Figma Make was the natural thing to try, as it lived within Figma…",
+    "topic": "design",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*1-xVAhi_xe9_5QefGZDtrQ.png"
+  },
+  {
+    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+    "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+    "source": "The Verge",
+    "date": "2026-11-27",
+    "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around…",
+    "topic": "code",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+  },
+  {
     "title": "Binding of Isaac developer removes AI music from Repentance Plus",
     "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
     "source": "The Verge",
@@ -86,23 +104,5 @@
     "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving…",
     "topic": "agents",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/10/MITTRInfosysSAP-social-card.png?resize=1200,600"
-  },
-  {
-    "title": "AI is the new old design material",
-    "url": "https://uxdesign.cc/ai-is-the-new-old-design-material-0e7f83540c9a?source=rss----138adf9c44c---4",
-    "source": "UX Collective",
-    "date": "2026-11-13",
-    "summary": "The field keeps arguing about whether designers should code, as if that question were new. Art and design have always been taught through materials, going back centuries.",
-    "topic": "design",
-    "image": "https://cdn-images-1.medium.com/max/1024/1*JuPAwnD1n1gK7HhzzrR1Yw.png"
-  },
-  {
-    "title": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
-    "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-    "source": "TechCrunch",
-    "date": "2026-11-13",
-    "summary": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U.S. Pro subscribers.",
-    "topic": "agents",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/chatgpt-wallet.jpg?resize=1200,729"
   }
 ]
