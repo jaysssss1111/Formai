@@ -70,6 +70,24 @@
     }
   },
   {
+    "title": "Apple could build an App Store for AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "source": "The Verge",
+    "date": "2026-12-06",
+    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of…",
+    "topic": "agents",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200"
+  },
+  {
+    "title": "The designer you can’t afford to cut",
+    "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "date": "2026-12-02",
+    "summary": "For a Stanford course, I gave an AI design-system auditor a link nobody could see. The text and background each used an approved color. Both were white. Then I gave it a notifications toggle that worked exactly as…",
+    "topic": "design",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*h948qUu4__OuecFDOpb5vA.jpeg"
+  },
+  {
     "title": "How I use AI as a solo designer",
     "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4",
     "source": "UX Collective",
@@ -86,23 +104,5 @@
     "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around…",
     "topic": "code",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DSC04405_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
-  },
-  {
-    "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-    "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-    "source": "The Verge",
-    "date": "2026-11-22",
-    "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs…",
-    "topic": "code",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/j7yPmbNCP4I-HD.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
-  },
-  {
-    "title": "Building AI that can work across the enterprise",
-    "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-    "source": "MIT Technology Review",
-    "date": "2026-11-16",
-    "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving…",
-    "topic": "agents",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/10/MITTRInfosysSAP-social-card.png?resize=1200,600"
   }
 ]
